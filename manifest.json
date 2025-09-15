@@ -1,0 +1,22 @@
+{
+  "manifest_version": 2,
+  "name": "Dewey Bookmark Organizer",
+  "version": "0.1.0",
+  "description": "Organize bookmarks into a Dewey Decimal inspired hierarchy inside an Inbox folder.",
+  "permissions": [
+    "bookmarks",
+    "storage"
+  ],
+  "background": {
+    "scripts": [
+      "ddc-data.js",
+      "classifier.js",
+      "organizer.js"
+    ]
+  },
+  "applications": {
+    "gecko": {
+      "id": "dewey-organizer@example.com"
+    }
+  }
+}
